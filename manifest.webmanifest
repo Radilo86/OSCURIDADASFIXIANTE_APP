@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "The Stifling Dark · Adversario",
+  "short_name": "Oscuridad",
+  "description": "La app juega como el Carnicero en El Aserradero.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0C110E",
+  "theme_color": "#0C110E",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
